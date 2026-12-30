@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>LusterQuest Consulting</title>
+<meta name="claude:search" content="Website for LusterQuest Consulting, an impact and transformation consultancy in Lagos. Visitors refine a turning gemstone pendant, explore services, take a carbon calculator, a Responsible Business Index and a culture quiz, and browse resources. Charcoal, ivory, emerald and champagne with faceted shapes.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="LusterQuest is an impact and transformation consultancy in Lagos. We help organisations change how they work, grow responsibly and create lasting value.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&text=LUSTERQECONLIGsulting&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top">
+  <a class="brand" href="#home" aria-label="LusterQuest Consulting, home"><img src="logo.svg" alt="" width="40" height="40"><span>LUSTERQUEST<small>CONSULTING</small></span></a>
+  <button id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <details name="m"><summary>What we do</summary><div><a href="#services">Services</a><a href="#platform">LusterQuest OS</a><a href="#academy">Academy</a></div></details>
+    <a href="#lagos">Business in Lagos</a>
+    <details name="m"><summary>Tools</summary><div><a href="#carbon-calculator">Carbon Calculator</a><a href="#responsible-business-index">Responsible Business Index</a><a href="#culture-quiz">Culture Quiz</a></div></details>
+    <a href="#resources">Resources</a>
+    <details name="m"><summary>About</summary><div><a href="#our-story">Our story</a><a href="#about">About us</a><a href="#team">Our people</a><a href="#impact">Our impact</a><a href="#insights">Insights</a><a href="#gallery">Gallery</a></div></details>
+    <a class="btn small" href="#contact">Talk to us</a>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- HOME -->
+<article data-page="home">
+  <section class="hero dark">
+    <div class="heroText">
+      <h1>The art of refinement.</h1>
+      <p class="big">We help organisations change how they work, grow responsibly and create lasting value.</p>
+      <p class="acts"><a class="btn" href="#responsible-business-index">Assess your business</a><a class="btn line" href="#carbon-calculator">Measure your footprint</a></p>
+    </div>
+    <div class="heroGem">
+      <div class="pend" id="pend" role="img" aria-label="A gold pendant set with twelve coloured gemstones around a diamond, turning slowly. It goes from dull to brilliant as you move the slider">
+        <div class="disc"><img src="pendant.webp" width="864" height="864" alt="" fetchpriority="high"><i></i></div>
+      </div>
+      <button type="button" id="spin">Pause</button>
+      <div class="refine">
+        <label for="refine">Drag to refine</label>
+        <input id="refine" type="range" min="0" max="100" value="100">
+        <div id="stages" class="stages"></div>
+        <p id="stageText" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="Frameworks and requirements we work with">
+    <p>We work with</p><ul><li><b>GRI</b> standards</li><li><b>CDP</b> disclosure</li><li><b>BRSR</b> reporting</li><li><b>SBTi</b> targets</li><li><b>CBAM</b> regulation</li></ul>
+  </section>
+
+  <section class="wrap intro">
+    <h2>Some of the most valuable things don’t shine at first.</h2>
+    <p class="big">They need someone to see them, shape them and bring out the light. LusterQuest does that for organisations.</p>
+  </section>
+
+  <section class="quad" id="homeServices" aria-label="What we do"></section>
+
+  <section class="dark band lagosTease">
+    <div class="wrap two">
+      <div>
+        <h2>Your footprint doesn’t look like the textbook’s.</h2>
+        <p class="big">A business in Lagos runs on diesel, borehole water and long commutes. We built our tools around that reality.</p>
+        <p class="acts"><a class="btn" href="#lagos">See the 13 issues we measure</a></p>
+      </div>
+      <div class="mini">
+        <label for="mini">If your generators burn this much diesel a month</label>
+        <output id="miniL" for="mini">1,000 litres</output>
+        <input id="mini" type="range" min="0" max="5000" step="50" value="1000">
+        <p>your generators alone release about</p>
+        <strong id="miniT">31.9 tonnes</strong>
+        <p>of carbon dioxide equivalent every year.</p>
+        <a href="#carbon-calculator">Work out the full picture</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="storyTease">
+    <div class="wrap"><h2>How would you build if you were building for the next 250 years?</h2></div>
+    <div class="farm" data-farm></div>
+    <div class="wrap farmFoot"><p>Many African businesses are built to survive. We help them last: finding the potential, giving it structure for generations and protecting the people and the earth it depends on.</p><a class="btn ink" href="#our-story">Read our story</a></div>
+  </section>
+
+  <section class="wrap two rbiTease">
+    <div class="facets" id="homePillars"></div>
+    <div>
+      <h2>How responsible is your business, really?</h2>
+      <p class="big">A policy on paper says very little. The Responsible Business Index looks at what your business actually does, across eight pillars.</p>
+      <p>Answer one pillar at a time. See your score, your gaps and what to fix first.</p>
+      <p class="acts"><a class="btn ink" href="#responsible-business-index">Begin the assessment</a></p>
+    </div>
+  </section>
+
+  <section class="teal band">
+    <div class="wrap two">
+      <div><h2>Good tools. Ready when you are.</h2><p class="big">Case studies, policy packs, templates and assessments, organised by service.</p><p class="acts"><a class="btn pale" href="#resources">Browse resources</a></p></div>
+      <ul class="stack3">
+        <li><a href="#culture-quiz"><b>Culture Quiz</b><span>Discover how your organisation really works</span></a></li>
+        <li><a href="#platform"><b>LusterQuest OS</b><span>ESG and carbon reporting in one workflow. In development</span></a></li>
+        <li><a href="#academy"><b>LusterQuest Academy</b><span>Practical sustainability skills for African organisations</span></a></li>
+        <li><a href="#insights"><b>Insights</b><span>Ideas for businesses built to last</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="green band closing"><div class="wrap"><h2>There is more in your organisation than anyone has seen yet.</h2><a class="btn ink" href="#contact">Start your quest</a></div></section>
+</article>
+
+<!-- STORY -->
+<article data-page="our-story" hidden>
+  <header class="head"><div class="wrap"><h1>A quest for luster.</h1><p class="big">How would you build if you were building for the next 250 years?</p></div></header>
+  <section class="wrap read">
+    <p>Picture a palm oil farm in southern Nigeria. The owner has a target: how many gallons to sell this year. It is a fair question. There are workers to pay, rent due and diesel to buy.</p>
+    <p>Now ask a different one. What will this farm be in 250 years?</p>
+  </section>
+  <div class="farm" data-farm></div>
+  <section class="wrap read">
+    <p>An oil palm is usually replaced at around 25 years. So a 250-year farm is ten generations of trees, and about as many generations of people. Suddenly the questions change.</p>
+  </section>
+  <section class="wrap four">
+    <div><h3>The earth</h3><p>Will the soil still give? Is the river clean? Where does the waste go?</p></div>
+    <div><h3>The people</h3><p>Are the workers safe and fairly paid? Do the families nearby share in what the land earns?</p></div>
+    <div><h3>The way it is run</h3><p>Who leads when the founder is gone? What is written down for them? Would a stranger trust the books?</p></div>
+    <div><h3>The money</h3><p>Does each harvest pay for the next one, or are we eating the seed?</p></div>
+  </section>
+  <section class="wrap read"><p>The first three are what the world calls ESG: environmental, social and governance. Add the fourth and you have sustainability. To us, it is simply how you build something your great-grandchildren will thank you for.</p></section>
+  <section class="dark band"><div class="wrap two">
+    <div><h2>Built to survive, or built to last</h2><p>Many African businesses are built to survive. With uncertain power, costly finance and changing rules, survival is an achievement. But a business that only survives often ends with the person who started it.</p><p>Nigeria knows what lost potential looks like. In the early 1960s, we were the world’s largest palm oil producer. The land did not lose its promise. Others planned, replanted and invested for longer.</p><p>Then came crude oil, which still made up just over half of Nigeria’s export earnings in the third quarter of 2026. Oil and minerals can fund a future, but they leave the ground only once. What we build with them has to outlast them.</p></div>
+    <figure class="share"><div><span style="height:43%"></span><b>43%</b><small>early 1960s</small></div><div><span style="height:2%"></span><b>Under 2%</b><small>today</small></div><figcaption>Nigeria’s share of the world palm oil market. Source: <a href="https://pwc.com/ng/en/publications/x-raying-the-nigerian-palm-oil-sector.html">PwC Nigeria</a>. Export figure: <a href="https://dailytimesng.com/nigerias-trade-surplus-jumps-63-42-to-n9-57tn-on-n27-25tn-exports/">Daily Times Nigeria</a>.</figcaption></figure>
+  </div></section>
+  <section class="wrap read">
+    <h2>Why we are called LusterQuest</h2>
+    <p>Luster is radiance, brilliance and glory. It is the light a rough stone holds before anyone thinks to polish it. We see that light in businesses across Nigeria and Africa, and our quest is to bring it out.</p>
+    <p>We help founders and leaders think beyond this quarter and this generation. We help them put in place the structure, people and systems that let a business use its full potential, care for what it touches and pass it all on.</p>
+    <h2>The Africa we are building towards</h2>
+    <p>We want to see African businesses turn their own resources into lasting wealth, lead in their fields and speak with confidence on the global stage. And while they rise, we want them to protect the earth that has been yielding its increase to us all along.</p>
+    <p>We have watched that Africa in films. We would like to help build it.</p>
+  </section>
+  <section class="gold band quote"><div class="wrap"><blockquote>“My dream is to see businesses that leave lasting legacies, structured for generations.”</blockquote><p>Modupe Phillips, Founder</p><a class="btn ink" href="#contact">Start your quest</a></div></section>
+</article>
+
+<!-- ABOUT -->
+<article data-page="about" hidden>
+  <header class="head"><div class="wrap"><h1>An African partner for responsible business.</h1><p class="big">Founded in 2023, LusterQuest is an impact and transformation consultancy based in Lagos. We combine advisory work, practical tools and training, so that responsible business becomes part of how organisations make decisions.</p></div></header>
+  <section class="wrap two vm">
+    <div><h2>Our vision</h2><p>To be a leading African partner in responsible business, enabling organisations to create shared prosperity through sustainable growth, environmental stewardship and measurable social impact.</p></div>
+    <div><h2>Our mission</h2><p>To equip businesses, institutions and communities with the expertise, technology and practical tools they need to integrate sustainability into decision-making, manage their environmental and social impacts, and build resilient, responsible organisations.</p></div>
+  </section>
+  <section class="teal band"><div class="wrap"><h2>Our values</h2><dl class="values">
+    <div><dt>Integrity</dt><dd>We say plainly what we see, and hold ourselves to the standards we advise on.</dd></div>
+    <div><dt>Innovation</dt><dd>We look for better ways, and make complex work clear.</dd></div>
+    <div><dt>Inclusion</dt><dd>We involve the people our work affects.</dd></div>
+    <div><dt>Accountability</dt><dd>We set clear owners and keep our commitments.</dd></div>
+    <div><dt>Measurable impact</dt><dd>We gather evidence before we recommend, and again after we deliver.</dd></div>
+  </dl></div></section>
+  <section class="wrap"><h2>From commitment to evidence</h2><div id="approach" class="four"></div></section>
+  <section class="dark band"><div class="wrap two founder">
+    <div class="mono" aria-hidden="true"><img src="logo.svg" alt="" width="260" height="260"></div>
+    <div><h2>Modupe Phillips</h2><p class="big">Founder and Principal Consultant</p><p>Modupe is a programme and transformation leader based in Lagos. Her work spans programme design and delivery, HR and operations, strategic communications and digital product development. She is PRINCE2 certified and the author of <cite>Think Like a Consultant</cite> (2026).</p></div>
+  </div></section>
+</article>
+
+<!-- TEAM -->
+<article data-page="team" hidden>
+  <header class="head"><div class="wrap"><h1>The people behind the work.</h1><p class="big">A management team in Lagos, and a network of volunteers across Nigeria.</p></div></header>
+  <section class="wrap"><h2>Management</h2><div id="teamList" class="teamList"></div></section>
+  <section class="dark band"><div class="wrap"><h2>A network of volunteers across Nigeria</h2><p class="big">Choose a state to see who is there and the work done.</p><div class="net" id="net"></div></div></section>
+  <section class="gold band closing"><div class="wrap"><h2>Give your skills to your own state.</h2><p class="big">Tell us where you live and what you do well. We will tell you where you can help.</p><p class="acts"><a class="btn ink" href="#contact" data-topic="Volunteer network" data-msg="I would like to volunteer. I live in ___ State, and I can help with ___.">Join the network</a></p></div></section>
+</article>
+
+<!-- NETWORK EDITOR: not in any menu. Open it by adding #network-editor to the address -->
+<article data-page="network-editor" hidden>
+  <header class="head"><div class="wrap"><h1>Volunteer network editor.</h1><p class="big">Choose a state, add the work, then click the map to place its pin. Your draft stays in this browser. Visitors see nothing until the saved file goes on the website.</p></div></header>
+  <section class="dark band"><div class="wrap"><div class="net" id="netEdit"></div></div></section>
+</article>
+
+<!-- SERVICES -->
+<article data-page="services" hidden>
+  <header class="head"><div class="wrap"><h1>Change you can see. Evidence you can show.</h1><p class="big">We lead change, measure what it achieves and work alongside the people it affects.</p></div></header>
+  <div id="serviceList"></div>
+  <section class="wrap versus">
+    <h2>Sustainability is the destination. ESG is the dashboard that tells you how you are doing.</h2>
+    <table class="stackT"><thead><tr><th></th><th>Sustainability</th><th>ESG</th></tr></thead><tbody>
+      <tr><th>What it is</th><td data-l="Sustainability">A long-term ambition</td><td data-l="ESG">A way to assess and manage performance</td></tr>
+      <tr><th>What it covers</th><td data-l="Sustainability">Planet, people and prosperity</td><td data-l="ESG">Environment, social and governance</td></tr>
+      <tr><th>The question</th><td data-l="Sustainability">Can this last, and is it good for those who come after us?</td><td data-l="ESG">What are our risks and results, and can we prove them?</td></tr>
+      <tr><th>Who uses it</th><td data-l="Sustainability">Businesses, governments and communities</td><td data-l="ESG">Mainly businesses, investors and regulators</td></tr>
+    </tbody></table>
+    <p>Sustainable development is the work of getting there. Sustainability is also wider than ESG: it asks whether growth is shared, whether resources are used again and whether future generations will have the same chances we do.</p>
+  </section>
+  <section class="wrap three">
+    <div class="c1"><h3>Environmental</h3><p>Protect the natural systems we depend on.</p><p>Climate action, biodiversity, renewable energy, waste, water and pollution control.</p></div>
+    <div class="c2"><h3>Social</h3><p>Improve lives and widen opportunity.</p><p>Human rights, education, healthcare, gender equality, inclusion, community development and decent work.</p></div>
+    <div class="c3"><h3>Economic</h3><p>Create value that lasts without harming people or the planet.</p><p>Inclusive growth, entrepreneurship, financial inclusion, sustainable finance, jobs, responsible investment and innovation.</p></div>
+  </section>
+  <section class="dark band"><div class="wrap two"><div class="wheelBox" id="wheel"></div><div><h2>Where sustainability reaches</h2><p>Choose a facet to see what it means.</p><div id="wheelText" class="wheelText" aria-live="polite"></div></div></div></section>
+  <section class="green band closing"><div class="wrap"><h2>Not sure where to start?</h2><p class="big">Tell us about your goals and what stands in the way. We will suggest a first step.</p><a class="btn ink" href="#contact">Start a conversation</a></div></section>
+</article>
+
+<!-- LAGOS -->
+<article data-page="lagos" hidden>
+  <header class="head"><div class="wrap"><h1>Your footprint doesn’t look like the textbook’s.</h1><p class="big">Most sustainability tools ask about electricity bills and company cars. A business in Lagos also runs on diesel, borehole water and long commutes. It works beside drains that flood and waste that may never reach a proper site.</p></div></header>
+  <section class="wrap">
+    <p class="read">Some of these issues add to climate change. Others pollute the city or put people at risk. They all matter, so we measure each one for what it is.</p>
+    <div class="chips" id="lagosFilter" role="group" aria-label="Show issues by effect"></div>
+    <div id="lagosGrid" class="lagosGrid"></div>
+    <p class="note">Lagos waste figures: <a href="https://openknowledge.worldbank.org/bitstreams/b52791ea-1ec7-4b11-999f-ba3bb997cc8b/download">World Bank, 2024</a>, using 2020 data.</p>
+  </section>
+  <section class="green band closing"><div class="wrap"><h2>See where your business stands.</h2><p class="acts"><a class="btn ink" href="#carbon-calculator">Measure my footprint</a><a class="btn line inkline" href="#responsible-business-index">Assess my business</a></p></div></section>
+</article>
+
+<!-- TOOLS -->
+<article data-page="carbon-calculator" hidden><div class="flow" data-flow="calc"></div></article>
+<article data-page="responsible-business-index" hidden><div class="flow" data-flow="rbi"></div></article>
+<article data-page="culture-quiz" hidden><div class="flow" data-flow="culture"></div></article>
+
+<!-- RESOURCES -->
+<article data-page="resources" hidden>
+  <header class="head"><div class="wrap"><h1>Good tools. Ready when you are.</h1><p class="big">Case studies to learn from, templates to put to work and assessments that show you where you stand.</p></div></header>
+  <section class="wrap">
+    <a class="bookCard" href="#think-like-a-consultant"><img src="book-cover.webp" width="877" height="1136" alt=""><span><span class="kind">Book</span><b>Think Like a Consultant</b><span>100 frameworks for strategy, transformation, process and performance, by Modupe Phillips. For trainees, professionals, managers and founders who want to be taken seriously.</span><i>See inside the book</i></span></a>
+    <div class="tabs scroll" id="resTabs" role="group" aria-label="Service"></div>
+    <div class="chips" id="resTypes" role="group" aria-label="Type"></div>
+    <div id="resList" class="resList" aria-live="polite"></div>
+    <p class="note">Templates and policies are starting points. Have a lawyer check policies and agreements before you adopt them. Assessments are for reflection and discussion, and are not clinical, legal or HR advice.</p>
+  </section>
+</article>
+
+<!-- BOOK -->
+<article data-page="think-like-a-consultant" hidden>
+  <header class="dark bookTop"><div class="wrap">
+    <div><p><a href="#resources">Resources</a> / Book</p><h1>Learn the language that earns respect.</h1><p class="big"><b>Think Like a Consultant</b> by Modupe Phillips. 100 consulting frameworks for strategy, transformation, process and performance, each told through a real working story with the question to ask, the steps to take and the mistake to avoid.</p><p class="acts" data-buy></p><p><a href="#contact" data-topic="Think Like a Consultant" data-msg="Please send me the 10 free frameworks from Think Like a Consultant.">Not ready yet? Ask for 10 frameworks free</a></p></div>
+    <img src="book-cover.webp" width="877" height="1136" alt="Front cover of Think Like a Consultant by Modupe Phillips">
+  </div></header>
+  <section class="wrap bookWhy"><h2>Every career has a moment when you can tell who has been in the room before.</h2><div><p>It isn’t seniority. It isn’t title. It’s the way they frame a messy problem: calmly, precisely, in the language leaders trust. The newcomer says “things are kind of chaotic”. The seasoned operator says “this is a stakeholder alignment problem, not a resourcing problem”, and the room leans in.</p><p>That difference isn’t talent. It’s vocabulary, and vocabulary can be learned. This book closes the gap.</p></div></section>
+  <section class="wrap"><h2>Not just for managers. For anyone serious about their name.</h2><div class="bookWho">
+    <div><h3>Executive trainees</h3><p>You want to rise fast and earn respect early. Learn the frameworks and phrasing senior leaders listen for, before your first review.</p></div>
+    <div><h3>Ambitious professionals</h3><p>You want to present ideas with structure and be taken seriously in meetings, interviews and promotion conversations.</p></div>
+    <div><h3>Managers and team leads</h3><p>You’re handed problems with no name and no manual. Get the right tool for each one, with the mistake to avoid.</p></div>
+    <div><h3>Founders and business owners</h3><p>Run your business with the discipline of a consultant: the SWOT, the RACI and the KPI tree you keep meaning to do properly.</p></div></div></section>
+  <section class="dark band"><div class="wrap"><h2>Eight parts. Five careers. One hundred tools you’ll actually use.</h2><div class="bookParts" id="bookParts"></div>
+    <h3>Every chapter gives you</h3><p class="big">A real story, the framework in plain English, a how-to diagram, the common mistake, when to use it and when not to, a worksheet, a practical assignment, a quiz and a team game, and the interview question with what a strong answer sounds like.</p></div></section>
+  <section class="wrap"><h2>Diagrams that tell you what to do, not just what things are called.</h2><p class="big">Each of the 128 diagrams carries the question to ask in every box, three numbered steps and the most common mistake, so you can use it in tomorrow’s meeting.</p><div class="bookPics">
+    <figure><img src="book-swot.webp" width="689" height="591" loading="lazy" alt="SWOT analysis diagram with a question to ask in each box"><figcaption>Chapter 1: SWOT Analysis</figcaption></figure>
+    <figure><img src="book-five.webp" width="693" height="703" loading="lazy" alt="Porter’s Five Forces diagram with a question to ask for each force"><figcaption>Chapter 3: Porter’s Five Forces</figcaption></figure>
+    <figure><img src="book-kotter.webp" width="693" height="459" loading="lazy" alt="Kotter’s eight-step change model diagram"><figcaption>Chapter 16: Kotter’s 8-Step Change Model</figcaption></figure>
+    <figure><img src="book-raci.webp" width="681" height="496" loading="lazy" alt="RACI matrix diagram with an example task table"><figcaption>Chapter 28: RACI Matrix</figcaption></figure></div></section>
+  <section class="gold band"><div class="wrap"><blockquote class="bookQ"><p>“If you can dedicate three months to internalising this, you will experience a mind shift. You will see problems differently, speak about them differently, and be seen differently because of it.”</p><footer>Modupe Phillips, from the foreword</footer></blockquote></div></section>
+  <section class="wrap bookWhy"><div><h2>Modupe Phillips</h2><p><b>Principal Consultant, LusterQuest Consulting</b><br>Lagos, Nigeria</p></div><div><p>Modupe Phillips is a programme and transformation leader with more than 13 years of experience across public-sector reform, CSR and ESG, entrepreneurship development, brand and communications, and business transformation.</p><p>As Head of Capacity Building at the Aigboje Aig-Imoukhuede Foundation, she conceived and led the AIG Public Leaders Programme, delivered in partnership with the Blavatnik School of Government, University of Oxford, for more than 200 senior Nigerian civil servants.</p><p>She has led CSR and sustainability work at GTBank, a 12-week business transformation at Pety Trade, and programmes at the SIA Foundation. Today she is Principal Consultant at LusterQuest Consulting.</p><p>She wrote this book because the tools that made her own work easier also made the leaders she worked with clearer, better prioritised and more respected.</p></div></section>
+  <section class="dark band"><div class="wrap bookWhy"><div><h2>Give your trainees and managers a shared language.</h2></div><div><p class="big">Team licences start from 10 seats and come with the worksheet pack and an optional live session with the author. Ready-made for graduate trainee, first-time manager and leadership programmes.</p><p class="acts"><a class="btn pale" href="#contact" data-topic="Think Like a Consultant" data-msg="I would like to ask about team licences for Think Like a Consultant. We would need about ___ seats.">Ask about team licences</a></p></div></div></section>
+  <section class="wrap"><h2>Start your new way of thinking this week.</h2><p class="big">One framework a day. Twenty minutes. You’ll sound different long before you finish.</p><p class="acts" data-buy></p></section>
+</article>
+
+<!-- OS -->
+<article data-page="platform" hidden>
+  <header class="head"><div class="wrap"><h1>All your ESG, GHG and carbon reporting, in one platform.</h1><p class="big">ESG information often lives in receipts, spreadsheets and people’s heads. LusterQuest OS brings it into one workflow. It is in development.</p><p class="acts"><a class="btn" href="#contact" data-topic="LusterQuest OS early access">Request early access</a></p></div></header>
+  <section class="wrap"><h2>How it works</h2><ol class="steps">
+    <li><h3>Collect</h3><p>Gather energy, fuel, travel, waste, supplier and social-impact data.</p></li><li><h3>Calculate</h3><p>Work out emissions using documented methods and appropriate emission factors.</p></li><li><h3>Analyse</h3><p>See where emissions come from, find data gaps, track targets and compare periods.</p></li><li><h3>Report</h3><p>Generate report drafts and disclosures mapped to supported requirements.</p></li><li><h3>Improve</h3><p>Track reduction initiatives, assign actions and monitor progress.</p></li></ol></section>
+  <section class="dark band"><div class="wrap"><h2>What each framework asks of you</h2><p class="big">Frameworks are not interchangeable. Support for all five is planned.</p>
+    <table class="stackT"><thead><tr><th>Name</th><th>What it is</th><th>Planned support</th></tr></thead><tbody>
+      <tr><th>GRI</th><td data-l="What it is">Global sustainability reporting standards</td><td data-l="Support">Disclosure mapping and report drafts</td></tr>
+      <tr><th>CDP</th><td data-l="What it is">Environmental disclosure system and questionnaires</td><td data-l="Support">Climate questionnaire data preparation</td></tr>
+      <tr><th>BRSR</th><td data-l="What it is">India’s Business Responsibility and Sustainability Report</td><td data-l="Support">Data templates for India-linked entities</td></tr>
+      <tr><th>SBTi</th><td data-l="What it is">Science Based Targets initiative, which validates targets</td><td data-l="Support">Baseline and target-tracking workflows</td></tr>
+      <tr><th>CBAM</th><td data-l="What it is">EU Carbon Border Adjustment Mechanism, a regulation for exporters</td><td data-l="Support">Embedded-emissions data for EU exports</td></tr>
+    </tbody></table><p>Each mapping will be tested against the current requirements before it is marked live.</p></div></section>
+</article>
+
+<!-- ACADEMY -->
+<article data-page="academy" hidden>
+  <header class="head"><div class="wrap"><h1>Practical sustainability skills for African organisations.</h1><p class="big">Short courses and cohort programmes for founders, managers, sustainability leads and programme teams.</p></div></header>
+  <section class="wrap four">
+    <div><h3>Courses</h3><p>Transformation, change, ESG and impact.</p></div><div><h3>Cohort programmes</h3><p>Peers learning and applying together.</p></div><div><h3>Team training</h3><p>Shaped around your organisation.</p></div><div><h3>Professional development</h3><p>For people building a career in this field.</p></div>
+  </section>
+  <section class="gold band closing"><div class="wrap"><h2>The first courses are being prepared.</h2><p class="big">Register your interest and tell us what you would like to learn.</p><a class="btn ink" href="#contact" data-topic="Academy and training">Register interest</a></div></section>
+</article>
+
+<!-- INSIGHTS -->
+<article data-page="insights" hidden>
+  <header class="head"><div class="wrap"><h1>Ideas for businesses built to last.</h1><p class="big">Stories, case studies and research on transformation, sustainability and impact in Africa.</p></div></header>
+  <section class="wrap two"><div><h2>Our first articles are on their way.</h2><p>We are writing on transformation, change, sustainability and ESG, and social impact. While you wait, start with the story behind our name, or see what doing business in Lagos leaves behind.</p><p class="acts"><a class="btn ink" href="#our-story">Read our story</a><a class="btn line inkline" href="#lagos">Business in Lagos</a></p></div>
+  <div class="brief"><h2>The LusterQuest briefing</h2><p>A monthly note on reporting changes, climate policy and practical ESG.</p><a class="btn" href="#contact" data-topic="Monthly briefing">Ask to join the list</a></div></section>
+</article>
+
+<!-- IMPACT -->
+<article data-page="impact" hidden>
+  <header class="head"><div class="wrap"><h1>Results we can stand behind.</h1><p class="big">Evidence, not adjectives. Every figure on this page will link to a project and a source.</p></div></header>
+  <section class="wrap"><h2>We publish a figure only once it is verified.</h2><p class="read">We ask our clients to measure what matters, so we do the same. Our first verified results are being prepared. Each one will follow the same four questions.</p>
+    <div class="four"><div><h3>The challenge</h3><p>What needed to change, and for whom?</p></div><div><h3>What we did</h3><p>What was designed and delivered, and by whom?</p></div><div><h3>What changed</h3><p>What is different now, and how do we know?</p></div><div><h3>What we learned</h3><p>What would we keep, and what would we do differently?</p></div></div></section>
+</article>
+
+<!-- GALLERY -->
+<article data-page="gallery" hidden>
+  <header class="head"><div class="wrap"><h1>The work, on the ground.</h1><p class="big">Moments from the communities, workshops and businesses we work with. Photographs will be added once permissions are confirmed.</p></div></header>
+  <section class="albums" id="albums"></section>
+</article>
+
+<!-- CONTACT -->
+<article data-page="contact" hidden>
+  <header class="head"><div class="wrap"><h1>Let’s build a more responsible future.</h1><p class="big">Tell us about your goals, reporting requirements, project or partnership opportunity. We will suggest a first step.</p></div></header>
+  <section class="wrap two contact">
+    <form id="contactForm" novalidate>
+      <label for="cName">Full name<input id="cName" autocomplete="name" required></label>
+      <label for="cEmail">Work email<input id="cEmail" type="email" autocomplete="email" required></label>
+      <label for="cOrg">Organisation<input id="cOrg" autocomplete="organization"></label>
+      <label for="cTopic">How can we help?<select id="cTopic"></select></label>
+      <label for="cMsg">Your message<textarea id="cMsg" rows="5" required></textarea></label>
+      <p id="cErr" class="err" role="alert"></p>
+      <button class="btn ink">Prepare my message</button>
+      <div id="cOut" hidden><h3>Your message is ready</h3><p>It has not been sent yet. Open it in your email app, or copy it and send it to modupe.phillips@lusterquest.com.</p><pre id="cText"></pre><p class="acts"><a id="cMail" class="btn">Open in email</a><button type="button" class="btn line inkline" id="cCopy">Copy message</button></p></div>
+    </form>
+    <aside><h2>Email us directly</h2><p class="mail">modupe.phillips@lusterquest.com</p><button class="btn line inkline" id="copyMail" type="button">Copy email address</button><p>Lagos, Nigeria. We aim to reply within two working days.</p><p>Instagram: <a href="https://www.instagram.com/lusterquest">@lusterquest</a></p></aside>
+  </section>
+</article>
+</main>
+
+<footer class="dark">
+  <div class="wrap foot">
+    <div><a class="brand" href="#home"><img src="logo.svg" alt="" width="48" height="48"><span>LUSTERQUEST<small>CONSULTING</small></span></a><p>Responsible business. Measurable impact. Sustainable growth.</p></div>
+    <div><h3>Work</h3><a href="#services">Services</a><a href="#lagos">Business in Lagos</a><a href="#platform">LusterQuest OS</a><a href="#academy">Academy</a></div>
+    <div><h3>Tools</h3><a href="#carbon-calculator">Carbon Calculator</a><a href="#responsible-business-index">Responsible Business Index</a><a href="#culture-quiz">Culture Quiz</a><a href="#resources">Resources</a></div>
+    <div><h3>Company</h3><a href="#our-story">Our story</a><a href="#about">About us</a><a href="#team">Our people</a><a href="#impact">Our impact</a><a href="#insights">Insights</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div>
+  </div>
+  <p class="wrap legal">© 2026 LusterQuest Consulting, Lagos, Nigeria</p>
+</footer>
+<script src="content.js"></script>
+<script src="gem.js"></script>
+<script src="farm.js"></script>
+<script src="nigeria.js"></script>
+<script src="network.js"></script>
+<script src="flows.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
