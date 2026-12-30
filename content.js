@@ -236,6 +236,6 @@ const LAGOS = [
 ];
 
 /* Paste the real shop addresses between the quotes */
-const BOOK = { selar: '', amazon: '', parts: [
+const BOOK = { selar: 'https://selar.com/ot1696i17q', amazon: '', parts: [
   ['Strategy and Business Analysis', 'SWOT, PESTLE, Five Forces, BCG, Blue Ocean', '1 to 15', '#2bb3ae'], ['Transformation and Change', 'Kotter, ADKAR, Bridges, RACI, DACI', '16 to 30', '#e8a33d'], ['Business Process Improvement', 'Lean, Six Sigma, DMAIC, 5 Whys, Pareto', '31 to 50', '#e0566a'], ['Operational Excellence', 'OKRs, Balanced Scorecard, KPI Tree, Hoshin Kanri', '51 to 60', '#7fd1cf'],
   ['Programme and Project Management', 'PRINCE2, Agile, Scrum, Critical Path, EVM', '61 to 70', '#a88bd0'], ['Operating Model and Org Design', 'Target Operating Model, Galbraith Star, RAPID', '71 to 80', '#5fa8d3'], ['Digital Transformation and Technology', 'Digital maturity, TOGAF, DevOps, Design Thinking', '81 to 90', '#7cc35a'], ['Risk, Governance and Controls', 'COSO, ISO 31000, Three Lines, FMEA, Heat Map', '91 to 100', '#f2c9a0']] };
